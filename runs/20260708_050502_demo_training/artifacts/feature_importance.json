@@ -1,0 +1,26 @@
+[
+  {
+    "feature": "marketing_spend",
+    "importance": 0.07506764983713843
+  },
+  {
+    "feature": "active_users",
+    "importance": 0.2565338865712044
+  },
+  {
+    "feature": "support_tickets",
+    "importance": 0.05161233423249118
+  },
+  {
+    "feature": "discount_rate",
+    "importance": 0.299349913110072
+  },
+  {
+    "feature": "segment_Enterprise",
+    "importance": 0.20946668891300882
+  },
+  {
+    "feature": "region_North",
+    "importance": 0.10796952733608516
+  }
+]

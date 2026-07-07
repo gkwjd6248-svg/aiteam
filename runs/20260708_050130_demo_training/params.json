@@ -1,0 +1,6 @@
+{
+  "dataset": "D:\\CODING\\AI_comp\\hackathon_dashboard\\demo\\sample_dataset.csv",
+  "target": "revenue_target",
+  "random_seed": 42,
+  "fallback_sleep_seconds": 0.3
+}

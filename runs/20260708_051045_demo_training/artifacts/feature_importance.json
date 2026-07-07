@@ -1,0 +1,66 @@
+[
+  {
+    "feature": "num__marketing_spend",
+    "importance": 0.4630394670152011
+  },
+  {
+    "feature": "num__active_users",
+    "importance": 0.4542566451571137
+  },
+  {
+    "feature": "num__support_tickets",
+    "importance": 0.014835239597281927
+  },
+  {
+    "feature": "num__discount_rate",
+    "importance": 0.01644813480061655
+  },
+  {
+    "feature": "num__day_of_year",
+    "importance": 0.005220670733410774
+  },
+  {
+    "feature": "cat__region_East",
+    "importance": 0.001966455370569824
+  },
+  {
+    "feature": "cat__region_North",
+    "importance": 0.005745807946483423
+  },
+  {
+    "feature": "cat__region_South",
+    "importance": 0.0028706988008648385
+  },
+  {
+    "feature": "cat__region_West",
+    "importance": 0.0
+  },
+  {
+    "feature": "cat__segment_Enterprise",
+    "importance": 0.020284965580192098
+  },
+  {
+    "feature": "cat__segment_Midmarket",
+    "importance": 0.00010552037424290376
+  },
+  {
+    "feature": "cat__segment_SMB",
+    "importance": 0.014575752674065492
+  },
+  {
+    "feature": "cat__channel_Direct",
+    "importance": 6.006181362085151e-06
+  },
+  {
+    "feature": "cat__channel_Partner",
+    "importance": 0.00014711077653391962
+  },
+  {
+    "feature": "cat__channel_Search",
+    "importance": 0.00020733423736044127
+  },
+  {
+    "feature": "cat__channel_Social",
+    "importance": 0.00029019075470090383
+  }
+]
