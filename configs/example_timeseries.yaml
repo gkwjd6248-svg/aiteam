@@ -1,0 +1,32 @@
+# 시계열 회귀 (LSTM). 데이터는 시간순 정렬되어 있어야 함.
+task: timeseries
+algo: nn
+model: lstm
+objective: regression
+metric: rmse
+seed: 42
+
+data:
+  train_path: data/train.csv
+  submission_path: data/sample_submission.csv   # 없으면 학습만 수행
+  target_col: target
+  feature_cols: []       # 타겟 제외 피처 컬럼 (마지막에 타겟이 붙음)
+  window: 14             # 과거 며칠(시점) 참조
+  horizon: 1             # 며칠 뒤 예측
+
+cv:
+  val_ratio: 0.2         # 뒤쪽 구간을 검증에 사용 (시간 순서 유지)
+
+hyperparams:
+  hidden_size: 64
+  num_layers: 2
+  dropout: 0.2
+
+train:
+  batch_size: 128
+  lr: 0.001
+  epochs: 100
+  patience: 8
+
+output:
+  submission_path: submissions/timeseries_submission.csv

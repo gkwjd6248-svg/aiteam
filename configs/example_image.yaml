@@ -1,0 +1,32 @@
+# 이미지 분류/회귀 (timm pretrained backbone).
+task: image
+algo: nn
+model: efficientnet_b0   # timm 백본 이름 (resnet18, convnext_tiny 등 캐시됨)
+objective: classification # classification | regression
+metric: macro_f1
+seed: 42
+
+data:
+  train_path: data/train.csv    # filename_col, target_col 포함
+  test_path: data/test.csv
+  submission_path: data/sample_submission.csv
+  target_col: label
+  filename_col: filename
+  img_dir: data/images
+  img_size: 224
+
+cv:
+  val_ratio: 0.2
+
+hyperparams:
+  num_classes: 2          # 클래스 수 (회귀면 1)
+  pretrained: true
+
+train:
+  batch_size: 32          # GPU 메모리에 맞게 조절
+  lr: 0.0003
+  epochs: 15
+  patience: 4
+
+output:
+  submission_path: submissions/image_submission.csv

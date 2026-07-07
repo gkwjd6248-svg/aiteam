@@ -1,0 +1,28 @@
+# === 대회 데이터·산출물 (대외비 — 절대 커밋 금지) ===
+data/*
+!data/.gitkeep
+submissions/*
+!submissions/.gitkeep
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# === 모델 가중치·로그 ===
+catboost_info/
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# === 로컬 도구 설정 ===
+.claude/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini

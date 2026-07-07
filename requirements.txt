@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+catboost
+optuna
+matplotlib
+seaborn
+torch
+torchvision
+timm

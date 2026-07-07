@@ -1,0 +1,27 @@
+# 정형 데이터 GBM 베이스라인 (1순위). model: all 이면 3종 앙상블.
+task: tabular
+algo: gbm
+model: all            # lightgbm | xgboost | catboost | all
+objective: regression # regression | classification
+metric: rmse          # rmse | mae | macro_f1 | accuracy | auc
+seed: 42
+
+data:
+  train_path: data/train.csv
+  test_path: data/test.csv
+  submission_path: data/sample_submission.csv
+  target_col: target
+  num_cols: []        # 비우면 target/cat 제외 전체 자동
+  cat_cols: []        # 범주형 컬럼명
+
+cv:
+  scheme: kfold       # kfold | group | time
+  n_splits: 5
+  group_col: null     # scheme=group 일 때 (온실/농가 ID 등)
+
+hyperparams:          # GBM 파라미터 (GBM_DEFAULTS에 덮어씀). 예:
+  learning_rate: 0.03
+  # n_estimators: 3000
+
+output:
+  submission_path: submissions/gbm_submission.csv
